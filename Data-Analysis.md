@@ -1,4 +1,13 @@
-Data analysis is conducted using the [R Software Environment](http://www.r-project.org/) in conjunction with the [SGP Package](http://centerforassessment.github.io/SGP/). The analysis takes place in 6 steps.
+Data analysis is conducted using the [R Software Environment](http://www.r-project.org/) in conjunction with the [SGP Package](http://centerforassessment.github.io/SGP/). Broadly, the analysis takes place in 6 steps.
+
+1. prepareSGP
+2. analyzeSGP
+3. combineSGP
+4. summarizeSGP
+5. visualizeSGP
+6. outputSGP
+
+Because these steps are almost always conducted simultaneously, the [SGP Package](http://centerforassessment.github.io/SGP/) has wrapper functions ```abcSGP``` and ```updateSGP``` that can be used to simplify the source code associated with the analysis.
 
 ```R
 ###########################################################
