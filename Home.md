@@ -3,13 +3,6 @@ This Wiki provides details associated with the SGP analysis of Hawaii longitudin
 1. Data preparation
 2. Data analysis
 
-## Data Preparation
-
-Data preparation involves taking data provided by the Hawaii Department of Education and producing a .Rdata file that will be subsequently analyzed in Step 2.
-
-
-
-
 
 ## Data Analysis
 
