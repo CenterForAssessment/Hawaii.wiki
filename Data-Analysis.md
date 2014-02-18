@@ -9,7 +9,9 @@ Data analysis is conducted using the [R Software Environment](http://www.r-proje
 
 Because these steps are almost always conducted simultaneously, the [SGP Package](http://centerforassessment.github.io/SGP/) has wrapper functions ```abcSGP``` and ```updateSGP``` that "wrap" the above 6 steps into a single function call and simplify the source code associated with the analysis.
 
-For the 2013 Hawaii analyses, we are updating analyses from the previous years and use the ```updateSGP``` function. The source code below 
+For the 2013 Hawaii analyses, we are updating analyses from the previous years and use the ```updateSGP``` function. The source code can be copy and pasted into R or executed using the ```source``` command. Note that the paths associated with the data being loaded might have to be adjusted based upon how your folders are set up. 
+
+In this analysis, ```updateSGP``` takes the Hawaii_SGP object containing all data and analyses up to 2012 and augments that with the 2013 data and subsequently runs all the 2013 analyses.
 
 
 ```R
