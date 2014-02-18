@@ -1,0 +1,1 @@
+Data preparation involves taking data provided by the Hawaii Department of Education and producing a .Rdata file that will be subsequently analyzed in Step 2.
