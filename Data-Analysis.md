@@ -1,0 +1,1 @@
+Data analysis is conducted using the [R Software Environment](http://www.r-project.org/) in conjunction with the [SGP Package](http://centerforassessment.github.io/SGP/). The analysis takes place in 6 steps.
