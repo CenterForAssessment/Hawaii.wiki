@@ -1,17 +1,22 @@
 Data analysis is conducted using the [R Software Environment](http://www.r-project.org/) in conjunction with the [SGP Package](http://centerforassessment.github.io/SGP/). Broadly, the analysis takes place in 6 steps.
 
-1. prepareSGP
-2. analyzeSGP
-3. combineSGP
-4. summarizeSGP
-5. visualizeSGP
-6. outputSGP
+1. [prepareSGP](https://github.com/CenterForAssessment/SGP/blob/master/R/prepareSGP.R)
+2. [analyzeSGP](https://github.com/CenterForAssessment/SGP/blob/master/R/analyzeSGP.R)
+3. [combineSGP](https://github.com/CenterForAssessment/SGP/blob/master/R/combineSGP.R)
+4. [summarizeSGP](https://github.com/CenterForAssessment/SGP/blob/master/R/summarizeSGP.R)
+5. [visualizeSGP](https://github.com/CenterForAssessment/SGP/blob/master/R/visualizeSGP.R)
+6. [outputSGP](https://github.com/CenterForAssessment/SGP/blob/master/R/outputSGP.R)
 
-Because these steps are almost always conducted simultaneously, the [SGP Package](http://centerforassessment.github.io/SGP/) has wrapper functions ```abcSGP``` and ```updateSGP``` that "wrap" the above 6 steps into a single function call and simplify the source code associated with the analysis.
+Because these steps are almost always conducted simultaneously, the [SGP Package](http://centerforassessment.github.io/SGP/) has wrapper functions 
+[```abcSGP```](https://github.com/CenterForAssessment/SGP/blob/master/R/abcSGP.R) and [```updateSGP```](https://github.com/CenterForAssessment/SGP/blob/master/R/updateSGP.R) 
+that "wrap" the above 6 steps into a single function call and simplify the source code associated with the analysis.
 
-For the 2013 Hawaii analyses, we are updating analyses from the previous years and use the ```updateSGP``` function. The source code can be copy and pasted into R or executed using the ```source``` command. Note that the paths associated with the data being loaded might have to be adjusted based upon how your folders are set up. 
+For the 2013 Hawaii analyses, we are updating analyses from the previous years and use the [```updateSGP```](https://github.com/CenterForAssessment/SGP/blob/master/R/updateSGP.R) function. 
+The source code can be copy and pasted into R or executed using the R ```source``` command. Note that the paths associated with the data being loaded might have to be adjusted based upon how 
+your folders are set up. 
 
-In this analysis, ```updateSGP``` takes the Hawaii_SGP object containing all data and analyses up to 2012 and augments that with the 2013 data and subsequently runs all the 2013 analyses.
+In this analysis, [```updateSGP```](https://github.com/CenterForAssessment/SGP/blob/master/R/updateSGP.R) takes the Hawaii_SGP object containing all data and analyses up to 
+2012 and augments that with the 2013 data and subsequently runs all the 2013 analyses.
 
 
 ```R
