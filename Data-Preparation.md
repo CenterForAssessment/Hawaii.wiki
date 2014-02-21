@@ -45,3 +45,5 @@ Hawaii_Data_LONG_2013 <- Hawaii_Data_LONG_2013[,my.variable.order]
 
 save(Hawaii_Data_LONG_2013, file="Data/Hawaii_Data_LONG_2013.Rdata")
 ```
+
+Note that the naming conventions associated with Hawaii data  provided by the DOE and the naming conventions used by the SGP Package
