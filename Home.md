@@ -8,6 +8,6 @@ Broadly, the SGP analysis of the longitudinal student data takes place in two st
 1. [Data Preparation](https://github.com/CenterForAssessment/Hawaii/wiki/Data-Preparation)
 2. [Data Analysis](https://github.com/CenterForAssessment/Hawaii/wiki/Data-Analysis)
 
-As most people familiar with conducting data analysis are aware, the bulk of the effort in the above two step process lies with data preparation.
-Following thorough data preparation, the data analysis using SGP package is designed to take clean data and make it as easy as possible to calculate, 
-output, and visualize all the output from SGP analyses. 
+Those familiar with data analysis are aware that the bulk of the effort in the above two step process lies with step 1: data preparation.
+Following thorough data preparation, data analysis using the SGP package takes clean data and makes it as easy as possible to calculate, 
+output, and visualize the results from SGP analyses. 
