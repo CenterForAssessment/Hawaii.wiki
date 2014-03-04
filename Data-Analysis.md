@@ -51,7 +51,7 @@ Hawaii_SGP <- updateSGP(
 save(Hawaii_SGP, file="Data/Hawaii_SGP.Rdata")
 ```
 
-Running this analysis will internally run the six steps mentioned earlier performing the following:
+Running this analysis will internally run the six steps mentioned earlier by performing the following:
 
 1. [```prepareSGP```](https://github.com/CenterForAssessment/SGP/blob/master/R/prepareSGP.R) Combines the 2013 LONG data file with the existing longitudinal LONG file in *Hawaii_SGP@Data* and run checks associated with `prepareSGP` on merge result.
 2. [```analyzeSGP```](https://github.com/CenterForAssessment/SGP/blob/master/R/analyzeSGP.R) Performs 2013 SGP analyses including student growth percentiles, baseline student growth percentiles, student growth projections, baseline student growth projections, lagged 
