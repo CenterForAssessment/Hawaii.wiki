@@ -49,7 +49,10 @@ save(Hawaii_Data_LONG_2013, file="Data/Hawaii_Data_LONG_2013.Rdata")
 Note that the naming conventions associated with Hawaii data provided by the DOE and the naming conventions used by the SGP Package are different. The
 [SGP Package](http://centerforassessment.github.io/SGP/) accomodates different state data naming conventions through the use of a meta-data lookup table
 embedded within the [SGPstateData](http://centerforassessment.github.io/SGPstateData/) Rdata object in the package. The variable name lookup table for 
-Hawaii is shown below.
+Hawaii is shown below with **names.provided** giving the state specific names, **names.sgp** the SGP Package specific names, **names.type** giving the type 
+associated with the variable which is used within [```summarizeSGP```](https://github.com/CenterForAssessment/SGP/blob/master/R/summarizeSGP.R) to construct 
+group summaries, **names.info** providing meta-data associated with the variable, and **names.output** a Boolean indicator of whether variable should be used
+with [```summarizeSGP```](https://github.com/CenterForAssessment/SGP/blob/master/R/summarizeSGP.R).
 
 |names.provided|names.sgp|names.type|names.info|names.output|
 |--------------|---------|----------|----------|------------|
