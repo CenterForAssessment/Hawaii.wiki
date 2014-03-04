@@ -51,8 +51,16 @@ Hawaii_SGP <- updateSGP(
 save(Hawaii_SGP, file="Data/Hawaii_SGP.Rdata")
 ```
 
-```mathjax
-$$
-X = \frac{X^2 + 2}{y - 3}
-$$
-```
+Running this analysis will internally run the six steps mentioned earlier performing the following:
+
+1. [```prepareSGP```] Combines the 2013 LONG data file with the existing longitudinal LONG file in *Hawaii_SGP@Data* and run checks associated with `prepareSGP` on merge result.
+2. [```analyzeSGP```] Performs 2013 SGP analyses including student growth percentiles, baseline student growth percentiles, student growth projections, baseline student growth projections, lagged 
+student growth projections, lagged baseline student growth projections. 
+3. [```combineSGP```] Merges results from 2013 analyses back into the master longitudinal record, *Hawaii_SGP@Data*, and calculates/creates scale scores associated with SGP targets.
+4. [```summarizeSGP```] Saves previous summaries to hard disk, *Hawaii_SGP@Summary*, as *Hawaii_SGP_Summary_2012.Rdata* and calculates new summaries for the current year.
+5. [```visualizeSGP```] Creates state level summary bubble plots, growth achievement plots (wave charts), and demonstration student growth plots.
+6. [```outputSGP```] Exports data in multiple formats: 
+  * *Hawaii_SGP_Data_LONG.txt.zip* a pipe delimited copy of *Hawaii_SGP@Data*, the complete master longitudinal record.
+  * *Hawaii_SGP_Data_LONG_2013.txt.zip* a pipe delimited copy of the 2013 longitudinal record subsetted from *Hawaii_SGP@Data*.
+  * *Hawaii_SGPData_WIDE.txt.zip* a pipe delimited WIDE version of the master longitudinal record, *Hawaii_SGP@Data*.
+  * *Hawaii_SGP_INSTRUCTOR_Data.txt.zip* a pipe delimited LONG version of the INSTRUCTOR_NUMBER file merged with the master longitudinal data record.
