@@ -50,3 +50,9 @@ Hawaii_SGP <- updateSGP(
 
 save(Hawaii_SGP, file="Data/Hawaii_SGP.Rdata")
 ```
+
+```mathjax
+$$
+X = \frac{X^2 + 2}{y - 3}
+$$
+```
