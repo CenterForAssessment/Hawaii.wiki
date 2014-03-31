@@ -47,7 +47,7 @@ save(Hawaii_Data_LONG_2013, file="Data/Hawaii_Data_LONG_2013.Rdata")
 ```
 
 Note that the naming conventions associated with Hawaii data provided by the DOE and the naming conventions used by the SGP Package are different. The
-[SGP Package](http://centerforassessment.github.io/SGP/) accomodates different state data naming conventions through the use of a meta-data lookup table
+[SGP Package](http://centerforassessment.github.io/SGP/) accommodates different state data naming conventions through the use of a meta-data lookup table
 embedded within the [SGPstateData](http://centerforassessment.github.io/SGPstateData/) Rdata object in the package. The variable name lookup table for 
 Hawaii is shown below with **names.provided** giving the state specific names, **names.sgp** the SGP Package specific names, **names.type** giving the type 
 associated with the variable which is used within [```summarizeSGP```](https://github.com/CenterForAssessment/SGP/blob/master/R/summarizeSGP.R) to construct 
@@ -57,15 +57,15 @@ with [```summarizeSGP```](https://github.com/CenterForAssessment/SGP/blob/master
 |names.provided|names.sgp|names.type|names.info|names.output|
 |--------------|---------|----------|----------|------------|
 |Year|YEAR|time|Year (testing year) associated with record||
-|IDNO|ID|individual|Unique student identifer||
+|IDNO|ID|individual|Unique student identifier||
 |LName|LAST_NAME|label|Last name of student||
 |FName|FIRST_NAME|label|First name of student||
 |Gr|GRADE|institution_level|Grade level of test taken||
 |Domain|CONTENT_AREA|content|Content area (Mathematics or Reading)||
 |Scale_Score|SCALE_SCORE|measure|Student scale score||
-|Proficiency_Level|ACHIEVEMENT_LEVEL|measure|Achievment level associated with student score||
+|Proficiency_Level|ACHIEVEMENT_LEVEL|measure|Achievement level associated with student score||
 |SCode_Admin_Rollup|SCHOOL_NUMBER|institution|School number rolled up for administration purposes possibly containing multiple SCHOOL_NUMBERs||
-|School_Admin_Rollup|SCHOOL_NAME|label|School name rolled up for adminiatration purposes possibly containing multiple SCHOOL_NUMBERs||
+|School_Admin_Rollup|SCHOOL_NAME|label|School name rolled up for administration purposes possibly containing multiple SCHOOL_NUMBERs||
 |GradeRange|GRADE_RANGE|institution_type|Grade range of school||
 |SchlType|SCHOOL_TYPE|institution_type|Type of School (Charter/DOE/Special)||
 |EMH.Level|EMH_LEVEL|institution_type|Elementary/Middle/High School designation||
@@ -80,7 +80,7 @@ with [```summarizeSGP```](https://github.com/CenterForAssessment/SGP/blob/master
 |DOE_Ethnic|ETHNICITY_DOE|demographic|Student ethnicity using DOE categories|TRUE|
 |Fed5_Ethnic|ETHNICITY_FED5|demographic|Student ethnicity using FED 5 categories|FALSE|
 |Fed7_Ethnic|ETHNICITY_FED7|demographic|Student ethnicity using FED 7 categories|FALSE|
-|Disadv|DISADVANTAGED_STATUS|demographic|Disadvantaed status|TRUE|
+|Disadv|DISADVANTAGED_STATUS|demographic|Disadvantaged status|TRUE|
 |ELL|ELL_STATUS|demographic|Student ELL status indicator|TRUE|
 |ELL_STATUS_MULTILEVEL|ELL_STATUS_MULTILEVEL|demographic|Student ELL multi-level status indicator|TRUE|
 |SpEd|SPECIAL_EDUCATION_STATUS|demographic|Student special education status indicator|TRUE|
