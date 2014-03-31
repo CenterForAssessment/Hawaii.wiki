@@ -19,7 +19,7 @@ In this analysis, [```updateSGP```](https://github.com/CenterForAssessment/SGP/b
 2012 and augments that with the 2013 data and subsequently runs all the 2013 analyses.
 
 
-```r
+```S
 ###########################################################
 ###
 ### Hawaii SGP Analysis for 2013
