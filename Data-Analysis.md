@@ -1,4 +1,4 @@
-Data analysis is conducted using the [R Software Environment](http://www.r-project.org/) in conjunction with the [SGP Package](http://centerforassessment.github.io/SGP/). Broadly, the analysis takes place in 6 steps.
+Data analysis is conducted using the [R Software Environment](http://www.r-project.org/) in conjunction with the [SGP Package](http://www.sgp.io). Broadly, the analysis takes place in 6 steps.
 
 1. [```prepareSGP```](https://github.com/CenterForAssessment/SGP/blob/master/R/prepareSGP.R)
 2. [```analyzeSGP```](https://github.com/CenterForAssessment/SGP/blob/master/R/analyzeSGP.R)
@@ -7,7 +7,7 @@ Data analysis is conducted using the [R Software Environment](http://www.r-proje
 5. [```visualizeSGP```](https://github.com/CenterForAssessment/SGP/blob/master/R/visualizeSGP.R)
 6. [```outputSGP```](https://github.com/CenterForAssessment/SGP/blob/master/R/outputSGP.R)
 
-Because these steps are almost always conducted simultaneously, the [SGP Package](http://centerforassessment.github.io/SGP/) has wrapper functions 
+Because these steps are almost always conducted simultaneously, the [SGP Package](http://www.sgp.io) has wrapper functions 
 [```abcSGP```](https://github.com/CenterForAssessment/SGP/blob/master/R/abcSGP.R) and [```updateSGP```](https://github.com/CenterForAssessment/SGP/blob/master/R/updateSGP.R) 
 that "wrap" the above 6 steps into a single function call and simplify the source code associated with the analysis.
 
