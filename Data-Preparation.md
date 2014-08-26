@@ -1,4 +1,11 @@
-Data preparation involves taking data provided by the Hawaii Department of Education and producing a .Rdata file that will be subsequently analyzed in Step 2. In the source code below, the data supplied is a pipe delimited file named Hawaii_Data_LONG_2013.txt and is located in the relative folder Data/Base_Files. Following that folder being read into the data, the data is cleaned up variable by variable to ensure that it matches previously established data naming conventions. 
+Data preparation involves taking data provided by the Hawaii Department of Education and producing a .Rdata file that will be subsequently analyzed in Step 2. This process is carried
+out annually as new data becomes available from the state assessment program. Links to the annual data preparation scripts and accompany documentation are provided as follows:
+
+* [Data Preparation 2013](https://github.com/CenterForAssessment/Hawaii/wiki/Data-Preparation-2013)
+* [Data Preparation 2014](https://github.com/CenterForAssessment/Hawaii/wiki/Data-Preparation-2014)
+
+
+In the source code below, the data supplied is a pipe delimited file named Hawaii_Data_LONG_2013.txt and is located in the relative folder Data/Base_Files. Following that folder being read into the data, the data is cleaned up variable by variable to ensure that it matches previously established data naming conventions. 
 
 ```R
 ###########################################################################
