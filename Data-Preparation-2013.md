@@ -101,7 +101,7 @@ with [```summarizeSGP```](https://github.com/CenterForAssessment/SGP/blob/master
 |VALID_CASE|VALID_CASE|individual inclusion|Valid case indicator||
 
 In addition to preparation the student level file for analysis, Hawaii also utilizes the SGP package [SGP Package](www.sgp.io) for the summarization of instructor level data.
-Utlization of this requires a student-instructor lookup file so that appropriate summary level variables can be created. In the source code below, student-instructor data provided
+Utilization of this requires a student-instructor lookup file so that appropriate summary level variables can be created. In the source code below, student-instructor data provided
 by the Hawaii Department of Education is read into R and cleaned for use in SGP analyses.
 
 ```R
