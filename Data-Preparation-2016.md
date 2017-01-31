@@ -114,6 +114,7 @@ Note that the naming conventions associated with Hawaii data provided by the DOE
 |Proficiency_Level|ACHIEVEMENT_LEVEL|measure|Achievement level associated with student score||
 |SCode_Admin_Rollup|SCHOOL_NUMBER|institution|School number rolled up for administration purposes possibly containing multiple SCHOOL_NUMBERs||
 |School_Admin_Rollup|SCHOOL_NAME|label|School name rolled up for administration purposes possibly containing multiple SCHOOL_NUMBERs||
+|FSY_SchCode|SCHOOL_NUMBER_FSY|institution|School number rolled up for FSY reporting||
 |GradeRange|GRADE_RANGE|institution_type|Grade range of school||
 |SchlType|SCHOOL_TYPE|institution_type|Type of School (Charter/DOE/Special)||
 |EMH.Level|EMH_LEVEL|institution_type|Elementary/Middle/High School designation||
@@ -139,6 +140,7 @@ Note that the naming conventions associated with Hawaii data provided by the DOE
 |HIGH_NEED_STATUS_DEMOGRAPHIC|HIGH_NEED_STATUS_DEMOGRAPHIC|demographic|High need status flag indicating ELL or SPED or DISADVANTAGED|TRUE|
 |FSY|FULL_SCHOOL_YEAR_STATUS|demographic|Full school year status indicator|TRUE|
 |SCHOOL_ENROLLMENT_STATUS|SCHOOL_ENROLLMENT_STATUS|institution_inclusion|School inclusion/accountability indicator||
+|SCHOOL_FSY_ENROLLMENT_STATUS|SCHOOL_FSY_ENROLLMENT_STATUS|institution_inclusion|School inclusion/accountability indicator||
 |DISTRICT_ENROLLMENT_STATUS|DISTRICT_ENROLLMENT_STATUS|institution_inclusion|District inclusion/accountability indicator||
 |COMPLEX_ENROLLMENT_STATUS|COMPLEX_ENROLLMENT_STATUS|institution_inclusion|Complex inclusion/accountability indicator||
 |COMPLEX_AREA_ENROLLMENT_STATUS|COMPLEX_AREA_ENROLLMENT_STATUS|institution_inclusion|Complex Area inclusion/accountability indicator||

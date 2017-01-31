@@ -2,8 +2,8 @@
 
 #### Student level data preparation
 
-In the source code below, the data supplied by the Hawaii Department of Education is a pipe delimited file named Hawaii_Data_LONG_2015.txt and is located in the relative folder 
-Data/Base_Files. Following the text data being read into R, the data is cleaned up variable by variable to ensure that it matches previously established data naming conventions. 
+In the source code below, the data supplied by the Hawaii Department of Education is a pipe delimited file named Hawaii_Data_LONG_2015.txt and is located in the relative folder
+Data/Base_Files. Following the text data being read into R, the data is cleaned up variable by variable to ensure that it matches previously established data naming conventions.
 
 ```R
 ###########################################################################
@@ -85,9 +85,9 @@ save(Hawaii_Data_LONG_2015, file="Data/Hawaii_Data_LONG_2015.Rdata")
 
 Note that the naming conventions associated with Hawaii data provided by the DOE and the naming conventions used by the SGP Package are different. The
 [SGP Package](http://www.sgp.io) accommodates different state data naming conventions through the use of a meta-data lookup table
-embedded within the [SGPstateData](https://github.com/CenterForAssessment/SGPstateData) Rdata object in the package. The variable name lookup table for 
-Hawaii is shown below with **names.provided** giving the state specific names, **names.sgp** the SGP Package specific names, **names.type** giving the type 
-associated with the variable which is used within [```summarizeSGP```](https://github.com/CenterForAssessment/SGP/blob/master/R/summarizeSGP.R) to construct 
+embedded within the [SGPstateData](https://github.com/CenterForAssessment/SGPstateData) Rdata object in the package. The variable name lookup table for
+Hawaii is shown below with **names.provided** giving the state specific names, **names.sgp** the SGP Package specific names, **names.type** giving the type
+associated with the variable which is used within [```summarizeSGP```](https://github.com/CenterForAssessment/SGP/blob/master/R/summarizeSGP.R) to construct
 group summaries, **names.info** providing meta-data associated with the variable, and **names.output** a Boolean indicator of whether variable should be used
 with [```summarizeSGP```](https://github.com/CenterForAssessment/SGP/blob/master/R/summarizeSGP.R).
 
@@ -103,6 +103,7 @@ with [```summarizeSGP```](https://github.com/CenterForAssessment/SGP/blob/master
 |Proficiency_Level|ACHIEVEMENT_LEVEL|measure|Achievement level associated with student score||
 |SCode_Admin_Rollup|SCHOOL_NUMBER|institution|School number rolled up for administration purposes possibly containing multiple SCHOOL_NUMBERs||
 |School_Admin_Rollup|SCHOOL_NAME|label|School name rolled up for administration purposes possibly containing multiple SCHOOL_NUMBERs||
+|FSY_SchCode|SCHOOL_NUMBER_FSY|institution|School number rolled up for FSY reporting||
 |GradeRange|GRADE_RANGE|institution_type|Grade range of school||
 |SchlType|SCHOOL_TYPE|institution_type|Type of School (Charter/DOE/Special)||
 |EMH.Level|EMH_LEVEL|institution_type|Elementary/Middle/High School designation||
@@ -128,6 +129,7 @@ with [```summarizeSGP```](https://github.com/CenterForAssessment/SGP/blob/master
 |HIGH_NEED_STATUS_DEMOGRAPHIC|HIGH_NEED_STATUS_DEMOGRAPHIC|demographic|High need status flag indicating ELL or SPED or DISADVANTAGED|TRUE|
 |FSY|FULL_SCHOOL_YEAR_STATUS|demographic|Full school year status indicator|TRUE|
 |SCHOOL_ENROLLMENT_STATUS|SCHOOL_ENROLLMENT_STATUS|institution_inclusion|School inclusion/accountability indicator||
+|SCHOOL_FSY_ENROLLMENT_STATUS|SCHOOL_FSY_ENROLLMENT_STATUS|institution_inclusion|School inclusion/accountability indicator||
 |DISTRICT_ENROLLMENT_STATUS|DISTRICT_ENROLLMENT_STATUS|institution_inclusion|District inclusion/accountability indicator||
 |COMPLEX_ENROLLMENT_STATUS|COMPLEX_ENROLLMENT_STATUS|institution_inclusion|Complex inclusion/accountability indicator||
 |COMPLEX_AREA_ENROLLMENT_STATUS|COMPLEX_AREA_ENROLLMENT_STATUS|institution_inclusion|Complex Area inclusion/accountability indicator||
